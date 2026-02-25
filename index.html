@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Neon Dock 3D Ultra</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Background -->
+<div class="bg-scene">
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+    <div class="glow-orb orb-3"></div>
+</div>
+<div class="scanlines"></div>
+
+<!-- Dock -->
+<div class="dock-stage">
+    <div class="dock-wrapper">
+        <div class="dock">
+            <div class="dock-body">
+                <ul style="display:flex;gap:32px;list-style:none;">
+
+                <li class="nav-item">
+                    <a href="#"><i class="fas fa-house"></i></a>
+                    <div class="tooltip">HOME</div>
+                    <div class="glow-dot"></div>
+                </li>
+
+                <li class="nav-item">
+                    <a href="#"><i class="far fa-user"></i></a>
+                    <div class="tooltip">PROFILE</div>
+                    <div class="glow-dot"></div>
+                </li>
+
+                <li class="nav-item">
+                    <a href="#"><i class="far fa-comment"></i></a>
+                    <div class="tooltip">MESSAGES</div>
+                    <div class="glow-dot"></div>
+                </li>
+
+                <li class="nav-item">
+                    <a href="#"><i class="fas fa-camera"></i></a>
+                    <div class="tooltip">GALLERY</div>
+                    <div class="glow-dot"></div>
+                </li>
+
+                <li class="nav-item">
+                    <a href="#"><i class="fas fa-gear"></i></a>
+                    <div class="tooltip">SETTINGS</div>
+                    <div class="glow-dot"></div>
+                </li>
+
+                </ul>
+            </div>
+
+            <!-- Floor shadow -->
+            <div class="dock-floor-shadow"></div>
+        </div>
+
+        <!-- Reflection -->
+        <div class="dock-reflection">
+            <div class="refl-item"><i class="fas fa-house"></i></div>
+            <div class="refl-item"><i class="far fa-user"></i></div>
+            <div class="refl-item"><i class="far fa-comment"></i></div>
+            <div class="refl-item"><i class="fas fa-camera"></i></div>
+            <div class="refl-item"><i class="fas fa-gear"></i></div>
+        </div>
+    </div>
+</div>
+
+<script src="js/main.js"></script>
+
+</body>
+</html>
